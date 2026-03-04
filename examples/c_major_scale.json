@@ -1,0 +1,40 @@
+{
+  "a4_hz": 440.0,
+  "bpm": 120,
+  "events": [
+    {
+      "dur_beats": 1,
+      "note": "C4"
+    },
+    {
+      "dur_beats": 1,
+      "note": "D4"
+    },
+    {
+      "dur_beats": 1,
+      "note": "E4"
+    },
+    {
+      "dur_beats": 1,
+      "note": "F4"
+    },
+    {
+      "dur_beats": 1,
+      "note": "G4"
+    },
+    {
+      "dur_beats": 1,
+      "note": "A4"
+    },
+    {
+      "dur_beats": 1,
+      "note": "B4"
+    },
+    {
+      "dur_beats": 2,
+      "note": "C5"
+    }
+  ],
+  "title": "C major scale (C4..C5) quarter notes",
+  "version": "melody_v1"
+}

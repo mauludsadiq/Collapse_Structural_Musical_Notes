@@ -1,0 +1,39 @@
+{
+  "consonance": {
+    "dissonant": [
+      1,
+      2,
+      5,
+      6,
+      10,
+      11
+    ],
+    "imperfect": [
+      3,
+      4,
+      8,
+      9
+    ],
+    "perfect": [
+      0,
+      7,
+      12
+    ]
+  },
+  "quality_number_to_semitones": {
+    "major_second": 2,
+    "major_seventh": 11,
+    "major_sixth": 9,
+    "major_third": 4,
+    "minor_second": 1,
+    "minor_seventh": 10,
+    "minor_sixth": 8,
+    "minor_third": 3,
+    "perfect_fifth": 7,
+    "perfect_fourth": 5,
+    "perfect_octave": 12,
+    "perfect_unison": 0,
+    "tritone": 6
+  },
+  "version": "interval_rules_v1"
+}

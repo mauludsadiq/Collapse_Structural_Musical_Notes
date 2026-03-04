@@ -1,0 +1,42 @@
+{
+  "a4_hz": {
+    "max": 480.0,
+    "min": 400.0,
+    "type": "number"
+  },
+  "accidental": [
+    "natural",
+    "sharp",
+    "flat",
+    "double_sharp",
+    "double_flat"
+  ],
+  "midi_note": {
+    "max": 127,
+    "min": 0,
+    "type": "integer"
+  },
+  "octave": {
+    "max": 9,
+    "min": -1,
+    "type": "integer"
+  },
+  "pitch_class": [
+    "C",
+    "C#",
+    "D",
+    "D#",
+    "E",
+    "F",
+    "F#",
+    "G",
+    "G#",
+    "A",
+    "A#",
+    "B"
+  ],
+  "tuning_system": [
+    "equal_temperament"
+  ],
+  "version": "note_feature_schema_v1"
+}

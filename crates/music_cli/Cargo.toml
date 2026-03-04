@@ -1,0 +1,19 @@
+[package]
+name = "music_cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "collapse-music"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+clap.workspace = true
+hound.workspace = true
+chrono.workspace = true
+music_core = { path = "../music_core" }

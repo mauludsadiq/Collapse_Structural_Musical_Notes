@@ -1,0 +1,1 @@
+Optional: place a cover.png here if you want to wrap WAV into MP4 via ffmpeg.

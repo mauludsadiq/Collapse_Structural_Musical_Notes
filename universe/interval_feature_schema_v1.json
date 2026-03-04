@@ -1,0 +1,29 @@
+{
+  "chromatic_semitones": {
+    "max": 24,
+    "min": 0,
+    "type": "integer"
+  },
+  "direction": [
+    "ascending",
+    "descending"
+  ],
+  "interval_number": [
+    "unison",
+    "second",
+    "third",
+    "fourth",
+    "fifth",
+    "sixth",
+    "seventh",
+    "octave"
+  ],
+  "interval_quality": [
+    "perfect",
+    "major",
+    "minor",
+    "augmented",
+    "diminished"
+  ],
+  "version": "interval_feature_schema_v1"
+}

@@ -1,0 +1,259 @@
+{
+  "notes": [
+    {
+      "accidental": "natural",
+      "frequency_hz": 130.812783,
+      "id": 1,
+      "interval_class": 0,
+      "midi_note": 48,
+      "name": "C3",
+      "octave": 3,
+      "pitch_class": "C"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 138.591315,
+      "id": 2,
+      "interval_class": 1,
+      "midi_note": 49,
+      "name": "C#3",
+      "octave": 3,
+      "pitch_class": "C#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 146.832384,
+      "id": 3,
+      "interval_class": 2,
+      "midi_note": 50,
+      "name": "D3",
+      "octave": 3,
+      "pitch_class": "D"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 155.563492,
+      "id": 4,
+      "interval_class": 3,
+      "midi_note": 51,
+      "name": "D#3",
+      "octave": 3,
+      "pitch_class": "D#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 164.813778,
+      "id": 5,
+      "interval_class": 4,
+      "midi_note": 52,
+      "name": "E3",
+      "octave": 3,
+      "pitch_class": "E"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 174.614116,
+      "id": 6,
+      "interval_class": 5,
+      "midi_note": 53,
+      "name": "F3",
+      "octave": 3,
+      "pitch_class": "F"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 184.997211,
+      "id": 7,
+      "interval_class": 6,
+      "midi_note": 54,
+      "name": "F#3",
+      "octave": 3,
+      "pitch_class": "F#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 195.997718,
+      "id": 8,
+      "interval_class": 7,
+      "midi_note": 55,
+      "name": "G3",
+      "octave": 3,
+      "pitch_class": "G"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 207.652349,
+      "id": 9,
+      "interval_class": 8,
+      "midi_note": 56,
+      "name": "G#3",
+      "octave": 3,
+      "pitch_class": "G#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 220.0,
+      "id": 10,
+      "interval_class": 9,
+      "midi_note": 57,
+      "name": "A3",
+      "octave": 3,
+      "pitch_class": "A"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 233.081881,
+      "id": 11,
+      "interval_class": 10,
+      "midi_note": 58,
+      "name": "A#3",
+      "octave": 3,
+      "pitch_class": "A#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 246.941651,
+      "id": 12,
+      "interval_class": 11,
+      "midi_note": 59,
+      "name": "B3",
+      "octave": 3,
+      "pitch_class": "B"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 261.625565,
+      "id": 13,
+      "interval_class": 0,
+      "midi_note": 60,
+      "name": "C4",
+      "octave": 4,
+      "pitch_class": "C"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 277.182631,
+      "id": 14,
+      "interval_class": 1,
+      "midi_note": 61,
+      "name": "C#4",
+      "octave": 4,
+      "pitch_class": "C#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 293.664768,
+      "id": 15,
+      "interval_class": 2,
+      "midi_note": 62,
+      "name": "D4",
+      "octave": 4,
+      "pitch_class": "D"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 311.126984,
+      "id": 16,
+      "interval_class": 3,
+      "midi_note": 63,
+      "name": "D#4",
+      "octave": 4,
+      "pitch_class": "D#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 329.627557,
+      "id": 17,
+      "interval_class": 4,
+      "midi_note": 64,
+      "name": "E4",
+      "octave": 4,
+      "pitch_class": "E"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 349.228231,
+      "id": 18,
+      "interval_class": 5,
+      "midi_note": 65,
+      "name": "F4",
+      "octave": 4,
+      "pitch_class": "F"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 369.994423,
+      "id": 19,
+      "interval_class": 6,
+      "midi_note": 66,
+      "name": "F#4",
+      "octave": 4,
+      "pitch_class": "F#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 391.995436,
+      "id": 20,
+      "interval_class": 7,
+      "midi_note": 67,
+      "name": "G4",
+      "octave": 4,
+      "pitch_class": "G"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 415.304698,
+      "id": 21,
+      "interval_class": 8,
+      "midi_note": 68,
+      "name": "G#4",
+      "octave": 4,
+      "pitch_class": "G#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 440.0,
+      "id": 22,
+      "interval_class": 9,
+      "midi_note": 69,
+      "name": "A4",
+      "octave": 4,
+      "pitch_class": "A"
+    },
+    {
+      "accidental": "sharp",
+      "frequency_hz": 466.163762,
+      "id": 23,
+      "interval_class": 10,
+      "midi_note": 70,
+      "name": "A#4",
+      "octave": 4,
+      "pitch_class": "A#"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 493.883301,
+      "id": 24,
+      "interval_class": 11,
+      "midi_note": 71,
+      "name": "B4",
+      "octave": 4,
+      "pitch_class": "B"
+    },
+    {
+      "accidental": "natural",
+      "frequency_hz": 523.251131,
+      "id": 25,
+      "interval_class": 0,
+      "midi_note": 72,
+      "name": "C5",
+      "octave": 5,
+      "pitch_class": "C"
+    }
+  ],
+  "tuning": {
+    "A4_hz": 440.0,
+    "system": "equal_temperament"
+  },
+  "version": "note_inventory_v1"
+}
